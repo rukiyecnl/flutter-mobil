@@ -23,7 +23,7 @@ class ProductCard extends StatelessWidget {
               tag: product.id ?? 0,
               child: ClipRRect(
                 borderRadius: BorderRadiusGeometry.vertical(
-                  top: Radius.circular(12),
+                  bottom: Radius.circular(12),
                 ),
                 child: Image.network(product.image ?? ""),
               ),
@@ -45,7 +45,7 @@ class ProductCard extends StatelessWidget {
                 Text(
                   product.tagline ?? "",
                   style: TextStyle(
-                    color: const Color.fromRGBO(244, 143, 177, 1),
+                    color: const Color.fromARGB(255, 87, 48, 61),
                     fontSize: 12,
                     overflow: TextOverflow.ellipsis,
                   ),

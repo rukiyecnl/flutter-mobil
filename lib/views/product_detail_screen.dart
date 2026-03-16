@@ -43,22 +43,39 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
-                      widget.product.name ?? "",
-                      style: TextStyle(
-                        fontSize: 28,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              widget.product.name ?? "",
+                              style: TextStyle(
+                                fontSize: 28,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
 
-                    SizedBox(height: 4),
+                            SizedBox(height: 4),
 
-                    Text(
-                      widget.product.tagline ?? "",
-                      style: TextStyle(
-                        fontStyle: FontStyle.italic,
-                        color: Colors.grey.shade600,
-                      ),
+                            Text(
+                              widget.product.tagline ?? "",
+                              style: TextStyle(
+                                fontStyle: FontStyle.italic,
+                                color: Colors.grey.shade600,
+                              ),
+                            ),
+                          ],
+                        ),
+                        Text(
+                          widget.product.price ?? "N/A",
+                          style: TextStyle(
+                            fontWeight: FontWeight.bold,
+                            fontSize: 20,
+                          ),
+                        ),
+                      ],
                     ),
 
                     SizedBox(height: 16),
@@ -74,16 +91,6 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
                     SizedBox(height: 4),
 
                     Text(widget.product.description ?? ""),
-
-                    SizedBox(height: 10),
-
-                    Text(
-                      widget.product.price ?? "N/A",
-                      style: TextStyle(
-                        fontWeight: FontWeight.bold,
-                        fontSize: 20,
-                      ),
-                    ),
 
                     SizedBox(height: 10),
 
